@@ -1,0 +1,77 @@
+How to use Modelsim 
+
+
+ModelSim uses **Tcl commands** in its Transcript window. To change directories, you need to use the `cd` command.
+
+## 1. Change your working directory
+
+In the ModelSim Transcript, type:
+
+```tcl
+cd C:/Nand2Tetris/Phase_1_Boolean_Logic
+```
+
+Press Enter.
+
+**Important:** Use forward slashes `/` instead of backslashes `\`.
+
+## 2. Check whether you're in the correct directory
+
+Type:
+
+```tcl
+pwd
+```
+
+Expected output:
+
+```text
+C:/Nand2Tetris/Phase_1_Boolean_Logic
+```
+
+## 3. Compile your Verilog files
+
+Now execute these commands one by one:
+
+**Create work library:**
+```tcl
+vlib work
+```
+
+**Compile NAND module:**
+```tcl
+vlog nand1.v
+```
+
+**Compile testbench:**
+```tcl
+vlog tb_nand1.v
+```
+
+## 4. Start simulation
+
+```tcl
+vsim work.tb_nand1
+```
+
+Then:
+
+```tcl
+run -all
+```
+
+You should see the four NAND truth-table combinations.
+
+---
+
+### A useful ModelSim tip
+
+You can also change directories using:
+
+```tcl
+cd {C:/Nand2Tetris/Phase_1_Boolean_Logic}
+```
+
+Curly braces are particularly useful when directory names contain spaces.
+
+**Your next step:** Try the `cd` command and tell me whether `pwd` shows the correct directory. We'll proceed from there.

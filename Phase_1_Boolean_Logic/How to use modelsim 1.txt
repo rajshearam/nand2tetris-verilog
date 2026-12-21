@@ -1,0 +1,6 @@
+vlog nand1.v
+vlog xor_gate.v
+vlog tb_xor_gate.v
+vsim -onfinish stop work.tb_xor_gate
+add wave -r /*
+run -all

@@ -1,0 +1,24 @@
+# ModelSim generated files
+work/
+*.wlf
+*.qdb
+*.qpg
+*.qtl
+*_info
+*_vmake
+
+# Backup files
+*.bak
+
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+*.rpt
+*.summary
+*.sof
+*.pof
+
+# Windows files
+Thumbs.db
+desktop.ini
