@@ -1,4 +1,4 @@
-\# From NAND Gates to a Computer: Nand2Tetris in Verilog
+-> From NAND Gates to a Computer: Nand2Tetris in Verilog
 
 
 
@@ -6,31 +6,31 @@ A hands-on digital logic and computer architecture project inspired by the Nand2
 
 
 
-\## Project Objectives
+-> Project Objectives
 
 
 
-\- Understand Boolean algebra and digital logic design.
+  Understand Boolean algebra and digital logic design.
 
-\- Build fundamental logic gates using only NAND gates.
+  Build fundamental logic gates using only NAND gates.
 
-\- Design arithmetic and memory components.
+  Design arithmetic and memory components.
 
-\- Develop a functional CPU and computer architecture.
+  Develop a functional CPU and computer architecture.
 
-\- Verify designs using Verilog testbenches and ModelSim.
+  Verify designs using Verilog testbenches and ModelSim.
 
-\- Explore FPGA implementation using Intel Cyclone IV.
+  Explore FPGA implementation using Intel Cyclone IV.
 
 
 
-\## Development Environment
+-> Development Environment
 
 
 
 | Tool | Version / Platform |
 
-|---|---|
+---------------------------------
 
 | HDL | Verilog |
 
@@ -44,7 +44,7 @@ A hands-on digital logic and computer architecture project inspired by the Nand2
 
 
 
-\## Project Structure
+-> Project Structure
 
 
 
@@ -80,7 +80,7 @@ nand2tetris-verilog/
 
 
 
-\## Phase 1: Boolean Logic
+-> Phase 1: Boolean Logic
 
 
 
@@ -110,7 +110,7 @@ Each component includes its Verilog implementation and a corresponding testbench
 
 
 
-\## Upcoming Work
+-> Upcoming Work
 
 
 
@@ -133,8 +133,7 @@ Each component includes its Verilog implementation and a corresponding testbench
 \- FPGA deployment
 
 
-
-\## Verification
+-> Verification
 
 
 
@@ -142,7 +141,7 @@ Each module is tested using a dedicated Verilog testbench in ModelSim. The testb
 
 
 
-\## Author
+-> Author
 
 
 
